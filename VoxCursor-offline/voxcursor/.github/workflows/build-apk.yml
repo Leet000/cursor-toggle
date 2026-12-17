@@ -1,6 +1,5 @@
 name: Build APK
 
-# Runs every time you push, and you can also start it by hand from the Actions tab.
 on:
   push:
   workflow_dispatch:
@@ -21,13 +20,15 @@ jobs:
       - uses: gradle/actions/setup-gradle@v4
 
       - name: Run unit tests
+        working-directory: VoxCursor-offline/voxcursor
         run: ./gradlew testDebugUnitTest
 
       - name: Build debug APK
+        working-directory: VoxCursor-offline/voxcursor
         run: ./gradlew assembleDebug
 
       - name: Upload APK
         uses: actions/upload-artifact@v4
         with:
           name: VoxCursor-debug-apk
-          path: app/build/outputs/apk/debug/*.apk
+          path: VoxCursor-offline/voxcursor/app/build/outputs/apk/debug/*.apk
