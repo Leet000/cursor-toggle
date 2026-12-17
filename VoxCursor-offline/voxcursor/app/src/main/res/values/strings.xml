@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">VoxCursor</string>
+    <string name="accessibility_service_description">Displays an on-screen pointer cursor and performs tap and swipe gestures driven by voice commands from your microphone or device audio.</string>
+    <string name="notification_channel_name">VoxCursor Audio &amp; Cursor</string>
+    <string name="notification_channel_description">Keeps voice listening active so you can control the cursor hands-free.</string>
+    <string name="nav_control">Control</string>
+    <string name="nav_playground">Playground</string>
+    
+    <string name="nav_settings">Settings</string>
+</resources>
