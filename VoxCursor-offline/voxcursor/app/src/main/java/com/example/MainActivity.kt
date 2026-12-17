@@ -193,7 +193,7 @@ fun VoxCursorAppRoot(
             }
             AudioSourceMode.DEVICE_AUDIO -> {
                 if (isDeviceAudioCapturing) {
-                    cursorViewModel.stopDeviceAudioCapture()
+                    cursorViewModel.stopAllAudioListeners
                 } else if (ContextCompat.checkSelfPermission(context, Manifest.permission.RECORD_AUDIO) ==
                     PackageManager.PERMISSION_GRANTED
                 ) {
